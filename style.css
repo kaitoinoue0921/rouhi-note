@@ -1,4 +1,4 @@
-:root{--bg:#faf7f2;--fg:#2b2622;--mute:#7a6f64;--line:#e6dfd4;--card:#fff;--acc:#a4502f}
+:root{--bg:#f6f3ec;--fg:#2b2622;--mute:#6f655a;--line:#d3cec3;--card:#f6f3ec;--acc:#a4502f}
 @media (prefers-color-scheme:dark){:root{--bg:#1c1a18;--fg:#ece6dc;--mute:#a49a8d;--line:#35312c;--card:#25221f;--acc:#e0976f}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:2;font-size:17px}
